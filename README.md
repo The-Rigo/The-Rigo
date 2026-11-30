@@ -8,9 +8,9 @@
 
 <div align="center">
   
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://rigodev-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/the-rigo94)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodri.ledezma9483@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://github.com/The-Rigo)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=The-Rigo&color=blueviolet&style=for-the-badge)
 
@@ -101,13 +101,13 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=The-Rigo&show_icons=true&count_private=true&hide_border=true&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" /> 
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=The-Rigo&theme=dark&hide_border=true&background=0D1117&stroke=0000&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="Streak Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=The-Rigo&show_icons=true&count_private=true&hide_border=false&title_color=0969da&icon_color=0969da&text_color=24292f&bg_color=ffffff" alt="GitHub Stats" /> 
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=The-Rigo&theme=default&hide_border=false&background=ffffff&stroke=d0d7de&ring=0969da&fire=ff4500&currStreakLabel=0969da" alt="Streak Stats" />
 </div>
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Rigo&layout=compact&hide_border=true&title_color=00D9FF&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="Top Languages" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=The-Rigo&theme=github_dark&utcOffset=-6" alt="Productive Time"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Rigo&layout=compact&hide_border=false&title_color=0969da&text_color=24292f&bg_color=ffffff&langs_count=8" alt="Top Languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=The-Rigo&theme=default&utcOffset=-6" alt="Productive Time"/>
 </div>
 
 ---
@@ -115,7 +115,7 @@
 ## 📈 Contribution Overview
 
 <div align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=The-Rigo&theme=github_dark" alt="Contribution Graph"/>
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=The-Rigo&theme=default" alt="Contribution Graph"/>
 </div>
 
 ---
@@ -140,6 +140,7 @@ Feel free to reach out for collaborations, questions, or just to say hi 👋
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://rigodev-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/the-rigo94)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodri.ledezma9483@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/The-Rigo)
