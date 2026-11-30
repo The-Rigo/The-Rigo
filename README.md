@@ -101,34 +101,21 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=The-Rigo&show_icons=true&count_private=true&hide_border=true&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&bg_color=0d1117" alt="Rodrigo's GitHub Stats" /> 
-  <img width="49%" height="195px" src="https://github-readme-streak-stats.herokuapp.com/?user=The-Rigo&theme=dark&hide_border=true&background=0D1117&stroke=0000&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="Rodrigo's Streak Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=The-Rigo&show_icons=true&count_private=true&hide_border=true&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" /> 
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=The-Rigo&theme=dark&hide_border=true&background=0D1117&stroke=0000&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="Streak Stats" />
 </div>
 
 <div align="center">
-  <img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Rigo&layout=compact&hide_border=true&title_color=00D9FF&text_color=c9d1d9&bg_color=0d1117&langs_count=10" alt="Most Used Languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Rigo&layout=compact&hide_border=true&title_color=00D9FF&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="Top Languages" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=The-Rigo&theme=github_dark&utcOffset=-6" alt="Productive Time"/>
 </div>
 
 ---
 
-## 📈 Contribution Stats
+## 📈 Contribution Overview
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=The-Rigo&theme=github_dark" width="100%" alt="Profile Summary"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=The-Rigo&theme=github_dark" alt="Repos per Language"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=The-Rigo&theme=github_dark" alt="Most Commit Language"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=The-Rigo&theme=github_dark" alt="Stats"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=The-Rigo&theme=github_dark&utcOffset=-6" alt="Productive Time"/>
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=The-Rigo&theme=github_dark" alt="Contribution Graph"/>
 </div>
 
 ---
