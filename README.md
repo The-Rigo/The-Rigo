@@ -101,21 +101,12 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=The-Rigo&show_icons=true&count_private=true&hide_border=false&title_color=0969da&icon_color=0969da&text_color=24292f&bg_color=ffffff" alt="GitHub Stats" /> 
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=The-Rigo&theme=default&hide_border=false&background=ffffff&stroke=d0d7de&ring=0969da&fire=ff4500&currStreakLabel=0969da" alt="Streak Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=The-Rigo&show_icons=true&count_private=true&hide_border=false&title_color=0969da&icon_color=0969da&text_color=24292f&bg_color=ffffff" alt="GitHub Stats" />
+  <img width="32.3%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Rigo&layout=compact&hide_border=false&title_color=0969da&text_color=24292f&bg_color=ffffff&langs_count=8" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=The-Rigo&layout=compact&hide_border=false&title_color=0969da&text_color=24292f&bg_color=ffffff&langs_count=8" alt="Top Languages" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=The-Rigo&theme=default&utcOffset=-6" alt="Productive Time"/>
-</div>
-
----
-
-## 📈 Contribution Overview
-
-<div align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=The-Rigo&theme=default" alt="Contribution Graph"/>
+  <img width="45%" src="https://github-readme-streak-stats.herokuapp.com/?user=The-Rigo&theme=default&hide_border=false&background=ffffff&stroke=d0d7de&ring=0969da&fire=ff4500&currStreakLabel=0969da" alt="Streak Stats" />
 </div>
 
 ---
